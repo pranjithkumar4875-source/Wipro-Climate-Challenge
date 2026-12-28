@@ -33,4 +33,25 @@ Initial repository documentation is being prepared. Further activities and asses
 
 5. Evidence
 
-Screenshots and genuine assessment records will be added as activities are completed.
+Week 1 – Climate Knowledge Practice
+
+Assessment Type: Beginner self-practice (not an official Wipro assessment)
+
+Question| Answer| Result
+Q1| Long-term changes in Earth's climate| Correct
+Q2| Waste| Correct
+Q3| Analysing data to find insights| Correct
+Q4| Solar energy| Correct
+Q5| Using resources efficiently and reducing waste| Correct
+
+Practice Score: 5/5 (100%)
+
+Learning Summary:
+
+- Understood the basic concept of climate change.
+- Learned how recycling helps reduce waste.
+- Understood the role of data science.
+- Identified renewable energy.
+- Learned the basic concept of a circular economy.
+
+Note: This is a five-question beginner self-practice exercise. It is not an official Wipro assessment or certification.
